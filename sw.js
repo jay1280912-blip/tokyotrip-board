@@ -1,4 +1,4 @@
-const CACHE_NAME = "wei-jay-tokyo-v2";
+const CACHE_NAME = "wei-jay-tokyo-v3";
 const CORE_ASSETS = [
   "./",
   "./index.html",
