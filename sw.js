@@ -1,13 +1,11 @@
-const CACHE_NAME = "wei-jay-tokyo-v1";
+const CACHE_NAME = "wei-jay-tokyo-v2";
 const CORE_ASSETS = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
-  "./icon-180.png",
-  "./icon-192.png",
-  "./icon-512.png",
-  "./icon-maskable-512.png"
+  "./apple-touch-icon.png"
 ];
+
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
